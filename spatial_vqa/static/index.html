@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spatial VQA</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><span class="brand">Spatial VQA</span><span id="model"></span></header>
+  <main>
+    <figure><img id="preview" src="/apollo.jpg" alt="Astronaut and flag on the Moon"><figcaption id="credit">Apollo 11 · <a href="https://www.nasa.gov/image-article/apollo-11-moonwalk/">NASA / Neil Armstrong</a></figcaption></figure>
+    <form id="form">
+      <label for="question">Ask about the image</label>
+      <textarea id="question" rows="3" maxlength="2000" required>In this picture, is the flag to the left or to the right of the astronaut?</textarea>
+      <div class="actions"><button type="submit" id="ask">Ask model</button><label class="file" for="photo">Choose image<input id="photo" type="file" accept="image/jpeg,image/png"></label></div>
+      <output id="answer" aria-live="polite"></output>
+    </form>
+  </main>
+</body>
+</html>

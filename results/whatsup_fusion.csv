@@ -1,0 +1,5 @@
+model,questions,correct,balanced_accuracy_percent
+vjepa21-continued-patch-fusion,1640,818,49.88
+dinov3-patch-fusion,1640,919,56.04
+vjepa21-grounded-tuned-text,1640,1104,67.32
+dinov3-grounded-tuned-text,1640,1199,73.11

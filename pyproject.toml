@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatial-vqa"
+version = "1.0.0"
+description = "Grounded visual question answering with V-JEPA 2.1, DINOv3, RoBERTa, and Qwen3.5"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.optional-dependencies]
+analysis = ["numpy>=1.26,<3"]
+data = ["ijson>=3.3,<4", "numpy>=1.26,<3", "Pillow>=11"]
+fusion = ["torch==2.14.1", "torchvision==0.29.1", "transformers==4.57.1", "huggingface-hub==0.36.2", "safetensors==0.8.0", "numpy==2.5.4", "Pillow==12.3.0", "einops==0.8.2", "timm==1.0.30", "ijson==3.5.1"]
+qwen = ["mlx==0.32.4", "mlx-vlm==0.7.12", "transformers==5.22.2", "huggingface-hub==2.4.0", "safetensors==0.8.0", "numpy==2.5.4", "Pillow==13.0.0", "ijson==3.6.0"]
+
+peft = ["peft==0.22.0", "transformers==5.22.2", "torch>=2.9,<3", "torchvision>=0.24,<1", "safetensors==0.8.0", "Pillow>=12"]
+
+[project.scripts]
+spatial-vqa = "spatial_vqa.predict:main"
+spatial-vqa-evaluate = "spatial_vqa.evaluate:main"
+spatial-vqa-compare = "spatial_vqa.analysis:main"
+spatial-vqa-demo = "spatial_vqa.demo:main"
+
+[tool.setuptools.packages.find]
+include = ["spatial_vqa*", "research*"]
+
+[tool.setuptools.package-data]
+spatial_vqa = ["static/*"]
+"spatial_vqa.qwen" = ["*.json"]
+research = ["protocol/*.json", "protocol/*.txt", "README.md"]

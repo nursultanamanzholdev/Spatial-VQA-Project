@@ -1,0 +1,10 @@
+model,questions,correct,positive_questions,positive_correct,negative_questions,negative_correct,balanced_accuracy_percent
+vjepa21-continued-patch-fusion,1640,818,820,637,820,181,49.88
+dinov3-patch-fusion,1640,919,820,612,820,307,56.04
+vjepa21-grounded-tuned-text,1640,1104,820,788,820,316,67.32
+dinov3-grounded-tuned-text,1640,1199,820,819,820,380,73.11
+qwen35-4b-base,1640,1632,820,820,820,812,99.51
+qwen35-9b-base,1640,1627,820,820,820,807,99.21
+qwen35-4b-answer-lora,1640,1610,820,820,820,790,98.17
+qwen35-4b-grounded-lora,1640,1612,820,820,820,792,98.29
+qwen35-4b-native-bf16,1640,1634,820,819,820,815,99.63
